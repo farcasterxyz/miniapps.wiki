@@ -31,8 +31,6 @@ The tool provides 3 inputs:
 
 Fill out at least url and then click Launch to open your frame. The url must use https and be accessible on the public internet. Use a tool like ngrok or cloudflared to develop against localhost.
 
-You can use the query parameters `frameUrl`, `splashImageUrl`, and `splashBackgroundColor` to share a frame in the playground.
-
 ## developing your frame
 
 A v2 frame is a web application. Use whatever tools you feel most comfortable developing web apps with.
