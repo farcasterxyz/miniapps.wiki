@@ -53,3 +53,8 @@ If you aren't in the chat get in touch with @deodad or @horsefacts.eth and we'll
 
 - Connecting a wallet for the first time doesn't work smoothly. Some combination of exiting and / or force quitting the Warpcast app and trying again will resolve.
 
+## faq
+
+- how do I test embeds?
+you can't yet with this tool. will come soon. embeds will just be a dynamic image + single button with the same options as this menu here, for now use your imagination.
+
