@@ -47,8 +47,13 @@ Check out [the reference repo](https://github.com/farcasterxyz/frames-v2-demo) t
 
 ## feedback
 
-Please give us feedback early and often in the Devs: Frames v2 group chat in Warpcast.
+Please give us feedback early and often in the Devs: Frames v2 group chat in Warpcast. Check the known issues section below first.
 
 If you aren't in the chat get in touch with @deodad or @horsefacts.eth and we'll get you in there.
 
 If you're feedback is related to this document you can comment on the gist.
+
+## know issues
+
+- Connecting a wallet for the first time doesn't work smoothly. Some combination of exiting and / or force quitting the Warpcast app and trying again will resolve.
+
