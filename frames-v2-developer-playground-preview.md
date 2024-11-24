@@ -35,13 +35,13 @@ Fill out at least url and then click Launch to open your frame. The url must use
 
 A v2 frame is a web application. Use whatever tools you feel most comfortable developing web apps with.
 
-Install the `@farcaster/frame-sdk`. There isn't documentation yet, you can rely on typing or [read the source code](https://github.com/farcasterxyz/frames/tree/main/packages/frame-sdk).
+Install `@farcaster/frame-sdk`. There isn't documentation yet and the API is unstable. The typing should help or [read the source code](https://github.com/farcasterxyz/frames/tree/main/packages/frame-sdk).
 
 Import the sdk with `import sdk from "@farcaster/frame-sdk";`
 
 The most interesting thing you can do with the sdk at this point is interact with the users connected wallet via `sdk.wallet.ethProvider`.
 
-Check out [the reference repo](https://github.com/farcasterxyz/frames-v2-demo) to see how to interact with the wallet using wagmi.
+Check out [the reference demo repo](https://github.com/farcasterxyz/frames-v2-demo) to see how to interact with the wallet using wagmi.
 
 ## feedback
 
