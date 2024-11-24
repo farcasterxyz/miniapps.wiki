@@ -1,0 +1,54 @@
+```
+ , ,  _   ,_ ,_ ,  ,
+ |_|,'|\  |_)|_)\_/ 
+'| |  |-\'| '| , /` 
+ ' `  '  `'  '(_/   
+ __,,_  _    , ,  _, _,  _, ___,   ,___,,  ,  _,  
+'|_,|_)'|\  |\/| /_,(_, / _' | \  /' |  |\ | / _  
+ | '| \ |-\ | `|'\_  _)'\_|`_|_,\/` _|_,|'\|'\_|` 
+ '  '  `'  `'  `   `'    _|'    '  '    '  `  _|  
+                        '                    '    
+```
+
+If you haven't already, read through the [Frames v2 FIP](https://github.com/farcasterxyz/protocol/discussions/205).
+
+# frames v2 dev playground
+
+Warpcast is opening up a playground that devs can use to start prototyping v2 frames. The playground may be buggy and the Frames SDK is unstable and not yet documented.
+
+If you want to be on the bleeding edge and help us with feedback you can use it.
+
+## accessing the playground
+
+Make sure you are on the latest version of Warpcast and have the latest Over-the-Air update.
+
+The playground can be access in the Warpcast mobile application at https://warpcast.com/~/developers/frame-playground. It's not yet available on web.
+
+The tool provides 3 inputs:
+- url - this is the URL that will be opened
+- splash image url
+- splash background color
+
+Fill out at least url and then click Launch to open your frame. The url must use https and be accessible on the public internet. Use a tool like ngrok or cloudflared to develop against localhost.
+
+You can use the query parameters `frameUrl`, `splashImageUrl`, and `splashBackgroundColor` to share a frame in the playground.
+
+## developing your frame
+
+A v2 frame is a web application. Use whatever tools you feel most comfortable developing web apps with.
+
+Install the `@farcaster/frame-sdk`. There isn't documentation yet, you can rely on typing or [read the source code](https://github.com/farcasterxyz/frames/tree/main/packages/frame-sdk).
+
+Import the sdk with `import sdk from "@farcaster/frame-sdk";`
+
+The most interesting thing you can do with the sdk at this point is interact with the users connected wallet via `sdk.wallet.ethProvider`.
+
+Check out [the reference repo](https://github.com/farcasterxyz/frames-v2-demo) to see how to interact with the wallet using wagmi.
+
+## feedback
+
+Please give us feedback early and often in the Devs: Frames v2 group chat in Warpcast.
+
+If you aren't in the chat get in touch with @deodad or @horsefacts.eth and we'll get you in there.
+
+If you're feedback is related to this document you can comment on the gist.
